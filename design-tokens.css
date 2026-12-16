@@ -1,0 +1,62 @@
+:root {
+  --rw-forest-green: #245C45;
+  --rw-sage-green: #8EAF91;
+  --rw-cream: #F4F0E6;
+  --rw-white: #FFFFFF;
+  --rw-charcoal: #252A26;
+  --rw-sand: #D9B98C;
+  --rw-muted-text: #737A74;
+  --rw-border: #E5E8E3;
+  --rw-success: #2E7D55;
+  --rw-warning: #B7791F;
+  --rw-error: #C2413B;
+
+  --rw-font-heading: "Poppins", sans-serif;
+  --rw-font-body: "Inter", sans-serif;
+
+  --rw-space-xs: 4px;
+  --rw-space-sm: 8px;
+  --rw-space-md: 12px;
+  --rw-space-base: 16px;
+  --rw-space-lg: 20px;
+  --rw-space-xl: 24px;
+  --rw-space-2xl: 32px;
+  --rw-space-3xl: 40px;
+  --rw-space-4xl: 48px;
+
+  --rw-radius-sm: 8px;
+  --rw-radius-md: 12px;
+  --rw-radius-lg: 16px;
+  --rw-radius-xl: 24px;
+  --rw-radius-pill: 999px;
+
+  --rw-shadow-card: 0 2px 10px rgba(37, 42, 38, 0.08);
+  --rw-shadow-floating: 0 4px 16px rgba(37, 42, 38, 0.12);
+}
+
+body {
+  color: var(--rw-charcoal);
+  background: var(--rw-white);
+  font-family: var(--rw-font-body);
+}
+
+h1, h2, h3, .rw-display {
+  font-family: var(--rw-font-heading);
+}
+
+.rw-button-primary {
+  min-height: 44px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: var(--rw-radius-md);
+  background: var(--rw-forest-green);
+  color: var(--rw-white);
+  font: 600 14px/20px var(--rw-font-body);
+}
+
+.rw-card {
+  border: 1px solid var(--rw-border);
+  border-radius: var(--rw-radius-lg);
+  background: var(--rw-white);
+  box-shadow: var(--rw-shadow-card);
+}
