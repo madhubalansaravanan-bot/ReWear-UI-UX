@@ -28,3 +28,9 @@ Create Figma color styles, text styles, and effect styles using the token names 
 
 ## Note
 These are starter design-system files based on the ReWear visual direction discussed for the project. Check them against the actual Figma file and adjust any values that differ from your current design.
+## 🎨 Figma Design & Prototype
+
+Explore the complete ReWear mobile app UI/UX design, including all 8 screens and interactive user flows.
+
+**Figma Project:** [View ReWear Design](https://www.figma.com/design/iPQLuKoMt72Xj6DGuJiQSo/Untitled?node-id=0-1)
+
