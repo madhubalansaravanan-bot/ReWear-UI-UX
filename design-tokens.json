@@ -1,0 +1,96 @@
+{
+  "brand": {
+    "name": "ReWear",
+    "tagline": "Wear More. Waste Less."
+  },
+  "colors": {
+    "forestGreen": "#245C45",
+    "sageGreen": "#8EAF91",
+    "cream": "#F4F0E6",
+    "white": "#FFFFFF",
+    "charcoal": "#252A26",
+    "sand": "#D9B98C",
+    "mutedText": "#737A74",
+    "border": "#E5E8E3",
+    "success": "#2E7D55",
+    "warning": "#B7791F",
+    "error": "#C2413B"
+  },
+  "typography": {
+    "fontFamilies": {
+      "heading": "Poppins",
+      "body": "Inter"
+    },
+    "styles": {
+      "display": {
+        "fontSize": 32,
+        "fontWeight": 600,
+        "lineHeight": 40
+      },
+      "h1": {
+        "fontSize": 24,
+        "fontWeight": 600,
+        "lineHeight": 32
+      },
+      "h2": {
+        "fontSize": 20,
+        "fontWeight": 600,
+        "lineHeight": 28
+      },
+      "h3": {
+        "fontSize": 16,
+        "fontWeight": 600,
+        "lineHeight": 24
+      },
+      "body": {
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": 20
+      },
+      "bodySmall": {
+        "fontSize": 12,
+        "fontWeight": 400,
+        "lineHeight": 16
+      },
+      "button": {
+        "fontSize": 14,
+        "fontWeight": 600,
+        "lineHeight": 20
+      },
+      "caption": {
+        "fontSize": 11,
+        "fontWeight": 400,
+        "lineHeight": 14
+      }
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "base": 16,
+    "lg": 20,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 40,
+    "4xl": 48
+  },
+  "radius": {
+    "small": 8,
+    "medium": 12,
+    "large": 16,
+    "xlarge": 24,
+    "pill": 999
+  },
+  "sizing": {
+    "mobileFrame": {
+      "width": 393,
+      "height": 852
+    },
+    "minimumTouchTarget": 44
+  },
+  "shadows": {
+    "card": "0 2px 10px rgba(37, 42, 38, 0.08)",
+    "floating": "0 4px 16px rgba(37, 42, 38, 0.12)"
+  }
+}
